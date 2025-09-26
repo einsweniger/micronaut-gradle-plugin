@@ -906,11 +906,11 @@
             "$ref": "#/definitions/Tag"
           }
         },
-        "status": {
+        "$status": {
           "type": "string",
-          "description": "pet status in the store",
+          "description": "pet $status in the store",
           "enum": [
-            "available",
+            "available/$ref",
             "pending",
             "sold"
           ]
